@@ -1,4 +1,4 @@
-# QSDsan-workshop
+# QSDsan-workshop: Workshop Materials for the Open-Source Tool QSDsan
 
 Materials for workshops on [QSDsan](https://github.com/QSD-Group/QSDsan), organized by edition. Each edition is a self-contained folder with what was used for that event (agenda, slides link, setup, exercises, pinned environment).
 
